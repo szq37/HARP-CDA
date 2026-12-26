@@ -1,4 +1,4 @@
-From Hypergraph Representations to Candidate-Specific Evidence: miRNA-Mediated Feedback and Path Routing for circRNA–Disease Association Prediction (HARP-CDA)
+Predicting circRNA—Disease Associations via miRNA-Mediated Feedback and Candidate-Specific Path Evidence Routing (HARP-CDA)
 
 - TAHE · Type-Aware Hypergraph Encoding
 - MAF · miRNA-Mediated Association Feedback
